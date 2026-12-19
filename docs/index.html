@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f63">
+  <meta name="description" content="A student-friendly campus lost and found board. Report, search, and help return misplaced belongings.">
+  <title>Find It — Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" data-action="navigate" data-page="browse" aria-label="Find It home">
+      <img class="brand-logo" src="assets/pccoe-logo.png" alt="PCCOE logo">
+      <span class="brand-copy">
+        <strong>Find It</strong>
+        <span>Campus lost &amp; found</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link is-active" type="button" data-action="navigate" data-page="browse">Browse items</button>
+      <button class="nav-link" type="button" data-action="navigate" data-page="report">Report an item</button>
+      <button class="nav-link admin-nav" type="button" data-action="navigate" data-page="admin">Admin review</button>
+    </nav>
+    <a class="header-cta" href="#report" data-action="navigate" data-page="report">
+      <span aria-hidden="true">＋</span> Post an item
+    </a>
+  </header>
+  <main id="app-view" tabindex="-1"></main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/pccoe-logo.png" alt="" aria-hidden="true">
+        <span><strong>Find It</strong><small>A campus project built to make returns easier.</small></span>
+      </div>
+      <p>Project by Mehek and Ram · Demo data stays in this browser</p>
+    </div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
